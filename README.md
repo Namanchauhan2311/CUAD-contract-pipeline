@@ -84,7 +84,7 @@ contract_id, summary, termination_clause, confidentiality_clause, liability_clau
 
 ## Approach
 
-**Model choice:** Uses `gemini-2.0-flash-001` — a lighter, faster model well-suited to structured extraction tasks like this one, rather than a heavier model that isn't needed for reliable clause-pulling.
+**Model choice:** Uses `gemini-3.1-flash-lite` — a lighter, faster model well-suited to structured extraction tasks like this one, rather than a heavier model that isn't needed for reliable clause-pulling.
 
 **Prompt design:**
 
